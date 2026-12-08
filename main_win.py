@@ -35,6 +35,14 @@ class Mainwin(QWidget):
         self.layout_line.addWidget(self.btn_next, alignment = Qt.AlignCenter)
 
         self.setLayout(self.layout_line)
+
+    def next_cliok(self):
+        self.tw = TestWin()
+        self.hiden()
+
+    def connects(self):
+        self.btn_next.clicked.connect(self.next_click)
+        
         
         
 app = QApplication([])
